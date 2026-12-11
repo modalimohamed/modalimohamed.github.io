@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional portfolio of Momen Rabee Mohamed Mahmoud — senior relationship executive, account advisor, and customer experience specialist." />
+  <meta name="theme-color" content="#16242b" />
+  <title>Momen Rabee Mohamed Mahmoud — Professional Portfolio</title>
+  <link rel="icon" href="/manus-storage/public/favicon_66462aed.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #16242b;
+      --ink-soft: #41515a;
+      --muted: #6f7d82;
+      --paper: #f3f0e9;
+      --paper-bright: #fbfaf7;
+      --card: #ffffff;
+      --line: #d9d6ce;
+      --gold: #b17d42;
+      --gold-deep: #8b5c2d;
+      --sage: #dce3de;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --shadow: 0 24px 55px rgba(22, 36, 43, 0.08);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+    body { background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; overflow-x: hidden; }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    button { font: inherit; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 64px)); margin: 0 auto; }
+    .eyebrow { color: var(--gold-deep); font-size: .74rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+    .section { padding: 112px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 48px; }
+    .section-title { max-width: 720px; font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 4.55rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.06; }
+    .section-title em, .hero-title em { color: var(--gold-deep); font-weight: 500; }
+    .section-intro { max-width: 360px; color: var(--muted); font-size: .95rem; }
+
+    /* Navigation */
+    .site-nav { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(217,214,206,.9); background: rgba(243,240,233,.9); backdrop-filter: blur(14px); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: 24px; }
+    .wordmark { color: var(--ink); text-decoration: none; font-family: var(--serif); font-size: 1.26rem; line-height: 1; white-space: nowrap; }
+    .wordmark span { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 1.65rem; }
+    .nav-links a { color: var(--ink-soft); font-size: .81rem; text-decoration: none; }
+    .nav-links a:hover { color: var(--gold-deep); }
+    .nav-cta { border: 1px solid var(--ink); padding: .62rem 1rem; color: var(--ink) !important; font-weight: 700; }
+    .nav-cta:hover { background: var(--ink); color: var(--paper) !important; }
+    .menu-btn { display: none; border: 1px solid var(--ink); background: transparent; padding: .53rem .78rem; color: var(--ink); cursor: pointer; }
+
+    /* Hero */
+    .hero { min-height: calc(100vh - 76px); display: grid; align-items: center; padding: 88px 0 92px; position: relative; }
+    .hero::after { content: ""; position: absolute; right: -15%; bottom: -18%; width: 60vw; height: 60vw; max-width: 770px; max-height: 770px; border: 1px solid rgba(177,125,66,.18); border-radius: 50%; pointer-events: none; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(300px, .6fr); align-items: center; gap: 76px; position: relative; z-index: 1; }
+    .hero-title { max-width: 830px; margin: 20px 0 28px; font-family: var(--serif); font-size: clamp(3.75rem, 8.8vw, 8.4rem); font-weight: 500; letter-spacing: -.068em; line-height: .94; }
+    .hero-copy { max-width: 610px; color: var(--ink-soft); font-size: 1.08rem; }
+    .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: .74rem 1.13rem; border: 1px solid var(--ink); text-decoration: none; font-size: .85rem; font-weight: 700; transition: transform .2s ease, background .2s ease, color .2s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-dark { background: var(--ink); color: var(--paper); }
+    .btn-dark:hover { background: var(--gold-deep); border-color: var(--gold-deep); }
+    .btn-quiet { border-color: var(--line); color: var(--ink-soft); }
+    .btn-quiet:hover { border-color: var(--gold); color: var(--gold-deep); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 20px 30px; margin-top: 50px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .83rem; }
+    .hero-meta strong { color: var(--ink); display: block; font-size: .91rem; font-weight: 600; }
+    .hero-card { position: relative; }
+    .portrait-card { aspect-ratio: 4 / 5; display: flex; align-items: end; position: relative; overflow: hidden; background: var(--ink); box-shadow: var(--shadow); }
+    .portrait-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 19%; filter: saturate(.9) contrast(1.03); }
+    .portrait-card::before { content: ""; position: absolute; z-index: 2; inset: 22px; border: 1px solid rgba(243,240,233,.48); pointer-events: none; }
+    .portrait-card::after { content: "MRMM"; position: absolute; z-index: 3; top: 28px; left: 30px; color: rgba(243,240,233,.82); font-size: .68rem; font-weight: 700; letter-spacing: .26em; text-shadow: 0 1px 8px rgba(0,0,0,.28); }
+    .portrait-caption { position: absolute; z-index: 3; right: 28px; bottom: 30px; max-width: 145px; border-left: 2px solid var(--gold); padding-left: 12px; color: rgba(243,240,233,.9); font-size: .72rem; line-height: 1.45; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+    .floating-note { position: absolute; right: -34px; bottom: -30px; width: 145px; padding: 17px; border: 1px solid var(--line); background: var(--paper-bright); box-shadow: 0 15px 30px rgba(22,36,43,.09); }
+    .floating-note b { display: block; color: var(--gold-deep); font-family: var(--serif); font-size: 1.8rem; font-weight: 500; line-height: 1; }
+    .floating-note span { display: block; margin-top: 6px; color: var(--muted); font-size: .72rem; line-height: 1.35; }
+
+    /* About */
+    .about { background: var(--paper-bright); }
+    .about-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 88px; align-items: start; }
+    .about-copy { color: var(--ink-soft); font-size: 1.08rem; }
+    .about-copy p + p { margin-top: 20px; }
+    .objective { margin-top: 28px; border-left: 3px solid var(--gold); padding: 18px 22px; background: var(--paper); color: var(--ink); font-size: 1.02rem; }
+    .fact-list { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); }
+    .fact { min-height: 132px; padding: 24px 20px 20px 0; border-bottom: 1px solid var(--line); }
+    .fact:nth-child(even) { padding-left: 20px; border-left: 1px solid var(--line); }
+    .fact-number { display: block; color: var(--gold-deep); font-family: var(--serif); font-size: 2.45rem; line-height: 1; }
+    .fact-label { display: block; margin-top: 11px; color: var(--muted); font-size: .78rem; line-height: 1.4; }
+
+    /* Strengths */
+    .strengths-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .strength { min-height: 220px; padding: 25px; border: 1px solid var(--line); background: rgba(255,255,255,.52); transition: transform .2s ease, box-shadow .2s ease; }
+    .strength:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .strength-num { color: var(--gold); font-family: var(--serif); font-size: 1.4rem; }
+    .strength h3 { margin: 30px 0 9px; font-family: var(--serif); font-size: 1.38rem; font-weight: 500; line-height: 1.1; }
+    .strength p { color: var(--muted); font-size: .84rem; line-height: 1.55; }
+
+    /* Experience */
+    .experience { background: var(--ink); color: var(--paper); }
+    .experience .section-title { color: var(--paper); }
+    .experience .section-title em { color: #d6a56a; }
+    .experience .section-intro { color: #aeb9ba; }
+    .timeline { border-top: 1px solid rgba(243,240,233,.24); }
+    .timeline-item { display: grid; grid-template-columns: 190px 1fr; gap: 56px; padding: 38px 0; border-bottom: 1px solid rgba(243,240,233,.24); }
+    .timeline-date { color: #d6a56a; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .timeline-role { font-family: var(--serif); font-size: clamp(1.65rem, 3vw, 2.55rem); font-weight: 500; line-height: 1.08; }
+    .timeline-company { margin-top: 7px; color: #bfc9c8; font-size: .95rem; }
+    .timeline-copy { margin-top: 19px; max-width: 780px; color: #bdc6c6; font-size: .9rem; }
+    .timeline-points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 30px; margin-top: 21px; padding-left: 18px; color: #e7e9e4; font-size: .84rem; }
+    .timeline-points li::marker { color: #d6a56a; }
+    .timeline-minor { padding: 27px 0; }
+    .timeline-minor .timeline-role { font-size: 1.35rem; }
+
+    /* Education and skills */
+    .education-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; }
+    .edu-list { border-top: 1px solid var(--line); }
+    .edu-item { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .edu-item h3 { font-family: var(--serif); font-size: 1.36rem; font-weight: 500; }
+    .edu-item p { margin-top: 5px; color: var(--muted); font-size: .87rem; }
+    .certificate-list { margin-top: 13px; padding-left: 18px; color: var(--ink-soft); font-size: .84rem; }
+    .skills-panel { padding: 28px; background: var(--paper-bright); border: 1px solid var(--line); }
+    .skills-panel h3 { margin-bottom: 18px; font-family: var(--serif); font-size: 1.65rem; font-weight: 500; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { padding: .43rem .65rem; border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); font-size: .76rem; }
+    .language-block { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .language-block h4 { color: var(--gold-deep); font-size: .72rem; letter-spacing: .15em; text-transform: uppercase; }
+    .language-block p { margin-top: 9px; color: var(--ink-soft); font-size: .88rem; }
+
+    /* CV / contact */
+    .cv-section { background: var(--sage); }
+    .cv-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 70px; align-items: center; }
+    .cv-copy p { max-width: 620px; margin-top: 18px; color: var(--ink-soft); }
+    .cv-card { padding: 30px; border: 1px solid rgba(22,36,43,.2); background: rgba(251,250,247,.72); }
+    .cv-card b { display: block; font-family: var(--serif); font-size: 1.45rem; font-weight: 500; }
+    .cv-card span { display: block; margin-top: 7px; color: var(--muted); font-size: .82rem; }
+    .cv-card .btn { margin-top: 20px; }
+    .contact { background: var(--paper-bright); }
+    .contact-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 80px; align-items: end; }
+    .contact-title { max-width: 740px; margin-top: 18px; font-family: var(--serif); font-size: clamp(3rem, 7vw, 6.4rem); font-weight: 500; letter-spacing: -.06em; line-height: .95; }
+    .contact-title em { color: var(--gold-deep); }
+    .contact-copy { margin-top: 25px; max-width: 540px; color: var(--ink-soft); }
+    .contact-list { border-top: 1px solid var(--line); }
+    .contact-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .contact-label { color: var(--muted); font-size: .72rem; letter-spacing: .13em; text-transform: uppercase; }
+    .contact-value { color: var(--ink); font-size: .88rem; font-weight: 700; text-align: right; text-decoration: none; }
+    .contact-value:hover { color: var(--gold-deep); }
+    .placeholder { color: var(--gold-deep); font-weight: 500; font-style: italic; }
+    footer { padding: 25px 0 30px; background: var(--paper-bright); border-top: 1px solid var(--line); color: var(--muted); font-size: .76rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+
+    @media (max-width: 900px) {
+      .wrap { width: min(var(--max), calc(100% - 40px)); }
+      .hero-grid, .about-grid, .education-grid, .cv-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .hero { padding: 75px 0 80px; }
+      .hero-card { max-width: 420px; }
+      .floating-note { right: -20px; }
+      .strengths-grid { grid-template-columns: repeat(2, 1fr); }
+      .section { padding: 88px 0; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(var(--max), calc(100% - 32px)); }
+      .nav-inner { min-height: 68px; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 16px; border-bottom: 1px solid var(--line); background: var(--paper); }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .nav-cta { border: 0; padding: 12px 0; }
+      .menu-btn { display: block; }
+      .hero-title { font-size: clamp(3.2rem, 16vw, 5.5rem); }
+      .hero-copy { font-size: 1rem; }
+      .hero-meta { gap: 18px; margin-top: 35px; }
+      .section-head { display: block; margin-bottom: 30px; }
+      .section-intro { margin-top: 17px; }
+      .section-title { font-size: clamp(2.65rem, 13vw, 4.3rem); }
+      .strengths-grid { grid-template-columns: 1fr; }
+      .strength { min-height: auto; }
+      .timeline-item { grid-template-columns: 1fr; gap: 14px; padding: 29px 0; }
+      .timeline-points { grid-template-columns: 1fr; }
+      .fact-list { grid-template-columns: 1fr 1fr; }
+      .fact:nth-child(even) { padding-left: 14px; }
+      .fact { padding-right: 12px; }
+      .cv-grid, .contact-grid { gap: 34px; }
+      .contact-row { align-items: flex-start; flex-direction: column; gap: 3px; }
+      .contact-value { text-align: left; }
+      .footer-inner { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" style="position:absolute;left:-9999px;">Skip to content</a>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="#top">Momen <span>R.</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <nav class="nav-links" id="site-menu" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#strengths">Strengths</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Let's connect ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Senior Relationship Executive · Customer Experience</p>
+          <h1 class="hero-title">People first.<br /><em>Solutions that last.</em></h1>
+          <p class="hero-copy">I help high-value customers feel heard, supported, and confident—turning complex conversations into clear resolutions and long-term relationships.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#experience">Explore my experience <span>↓</span></a>
+            <a class="btn btn-quiet" href="#contact">Contact me <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>Ajman, UAE</strong><span>Egyptian · Open to opportunity</span></div>
+            <div><strong>Etisalat Emirates</strong><span>Senior Relationship Executive</span></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Momen Rabee Mohamed Mahmoud">
+          <div class="portrait-card"><img class="portrait-photo" src="/momen-profile.png" alt="Portrait of Momen Rabee Mohamed Mahmoud" /><p class="portrait-caption">Relationship management, service quality, and thoughtful communication.</p></div>
+          <div class="floating-note"><b>7+</b><span>years across customer experience, advisory, and administration</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">Profile</p>
+          <h2 class="section-title" style="margin-top:18px;">A calm voice in <em>complex moments.</em></h2>
+          <div class="about-copy" style="margin-top:28px;">
+            <p>I am Momen Rabee Mohamed Mahmoud, a relationship and customer experience professional with a background in high-value account management, client consultation, escalation handling, and service quality.</p>
+            <p>My strength is connecting careful listening with practical action: understanding the real issue, building a clear path forward, and protecting both the customer relationship and the organization’s standards.</p>
+          </div>
+          <div class="objective"><strong>Career objective</strong><br />To contribute my background, qualifications, and experience to a reputable organization—particularly in the industrial or caregiving sectors—while continuing to grow professionally.</div>
+        </div>
+        <div class="fact-list" aria-label="Career facts">
+          <div class="fact"><span class="fact-number">7+</span><span class="fact-label">Years of professional and early-career experience</span></div>
+          <div class="fact"><span class="fact-number">100%</span><span class="fact-label">Data accuracy target in operational quality control</span></div>
+          <div class="fact"><span class="fact-number">4</span><span class="fact-label">Languages across native, professional, and basic levels</span></div>
+          <div class="fact"><span class="fact-number">UAE</span><span class="fact-label">Currently based in Ajman, with Egyptian roots</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="strengths">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">How I add value</p><h2 class="section-title" style="margin-top:18px;">The work behind <em>the outcome.</em></h2></div><p class="section-intro">Professional strengths shaped by high-stakes customer interactions, operational standards, and a commitment to clear communication.</p></div>
+        <div class="strengths-grid">
+          <article class="strength"><span class="strength-num">01</span><h3>Stakeholder consultation</h3><p>Listen closely, analyze concerns, and identify the root cause behind a client’s issue—not only the symptom.</p></article>
+          <article class="strength"><span class="strength-num">02</span><h3>Resolution management</h3><p>Build practical solutions for complex inquiries while keeping actions aligned with company policy and satisfaction standards.</p></article>
+          <article class="strength"><span class="strength-num">03</span><h3>Crisis de-escalation</h3><p>Maintain composure and a positive brand image through high-pressure negotiations and sensitive complaints.</p></article>
+          <article class="strength"><span class="strength-num">04</span><h3>Account onboarding</h3><p>Manage end-to-end administrative steps for new prestige accounts with care for accuracy, compliance, and detail.</p></article>
+          <article class="strength"><span class="strength-num">05</span><h3>Business development</h3><p>Translate product benefits into relevant recommendations that help potential clients make confident decisions.</p></article>
+          <article class="strength"><span class="strength-num">06</span><h3>Quality & reporting</h3><p>Audit updates, produce useful reports, coach teams, and turn interaction data into actionable insight.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Career timeline</p><h2 class="section-title" style="margin-top:18px;">From account care to <em>trusted advisory.</em></h2></div><p class="section-intro">A career built around premium service, problem solving, operational quality, and the human side of business.</p></div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">Oct 2024 — Present</div>
+            <div><h3 class="timeline-role">Senior Relationship Executive</h3><p class="timeline-company">Etisalat Emirates · Ajman, UAE · Emirati, Prestige & High-Value Segment</p><ul class="timeline-points"><li>Conduct in-depth needs assessments for high-value client concerns.</li><li>Develop solutions aligned with policy and satisfaction standards.</li><li>Navigate sensitive complaints and high-pressure negotiations.</li><li>Manage new prestige account onboarding with accuracy and compliance.</li><li>Educate potential clients on product benefits and tailored recommendations.</li><li>Prepare senior-management briefs for high-priority escalations.</li><li>Analyze interactions to report on product performance and behavior trends.</li></ul></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Jun 2024 — Sep 2024</div>
+            <div><h3 class="timeline-role">Senior Account Advisor</h3><p class="timeline-company">Etisalat Emirates · Cairo, Egypt · Prestige Non-Emirati & High-Value Customers</p><ul class="timeline-points"><li>Delivered prompt, professional service to premium international clients.</li><li>Resolved complex inquiries, transactions, and sensitive complaints across channels.</li><li>Maintained accurate, compliant customer records.</li><li>Monitored feedback and transaction trends to support retention.</li></ul></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Dec 2023 — May 2024</div>
+            <div><h3 class="timeline-role">Subject Matter Expert</h3><p class="timeline-company">Etisalat Emirates · Cairo, Egypt</p><ul class="timeline-points"><li>Served as a primary resource for complex product information.</li><li>Provided technical support and guidance to customer advisors.</li><li>Coached communication standards for high-stakes customer interactions.</li><li>Analyzed competitive advantages and service standards to support retention.</li><li>Streamlined internal documentation for accurate, compliant information sharing.</li></ul></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Dec 2022 — Nov 2023</div>
+            <div><h3 class="timeline-role">Account Advisor</h3><p class="timeline-company">Etisalat Emirates · Cairo, Egypt</p></div>
+          </article>
+          <article class="timeline-item timeline-minor">
+            <div class="timeline-date">2017 — 2018</div>
+            <div><h3 class="timeline-role">Volunteer · HR Administrative Assistant (Internship)</h3><p class="timeline-company">Charity Organization · Aug 2017 — Dec 2017</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap education-grid">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2 class="section-title" style="margin-top:18px;">A broad base for <em>people-focused work.</em></h2>
+          <div class="edu-list" style="margin-top:35px;">
+            <article class="edu-item"><h3>Bachelor of Law</h3><p>Mansoura University · 2017</p></article>
+            <article class="edu-item"><h3>Diploma in Business Administration</h3><p>The American University in Cairo · 2017</p><ul class="certificate-list"><li>Foundation Certificate in Business Administration</li><li>Career Certificate in Interpersonal Skills</li><li>Career Certificate in Public Relations</li></ul></article>
+            <article class="edu-item"><h3>Introduction to Caregiving</h3><p>Alison · 2025</p></article>
+          </div>
+        </div>
+        <aside class="skills-panel">
+          <p class="eyebrow">Capabilities</p>
+          <h3>Tools, communication & service quality</h3>
+          <div class="tag-list"><span class="tag">Microsoft Word</span><span class="tag">Microsoft Excel</span><span class="tag">PowerPoint</span><span class="tag">Outlook</span><span class="tag">Interpersonal skills</span><span class="tag">Communication</span><span class="tag">Client retention</span><span class="tag">Data reporting</span><span class="tag">Quality control</span><span class="tag">Team coaching</span></div>
+          <div class="language-block"><h4>Language skills</h4><p><strong>Arabic</strong> Native<br /><strong>English</strong> Very good (B2)<br /><strong>French</strong> Good (B1)<br /><strong>German</strong> Basic (A2)<br /><strong>Spanish</strong> Basic (A1)</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section cv-section" id="cv">
+      <div class="wrap cv-grid"><div class="cv-copy"><p class="eyebrow">Résumé</p><h2 class="section-title" style="margin-top:18px;">The full story, <em>in one document.</em></h2><p>Download the latest version of my CV for a concise overview of my experience, education, language skills, and professional strengths.</p></div><div class="cv-card"><b>Download Momen's CV</b><span>Momen Mohamed · PDF résumé</span><a class="btn btn-dark" href="/Momen_Mohamed_CV.pdf" target="_blank" rel="noopener noreferrer" download="Momen_Mohamed_CV.pdf">Download CV <span>↗</span></a></div></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid"><div><p class="eyebrow">Contact</p><h2 class="contact-title">Let's talk about the <em>next opportunity.</em></h2><p class="contact-copy">Whether you are building a high-value customer team, improving service quality, or looking for a dependable relationship professional, I would be glad to hear from you.</p></div><div class="contact-list"><div class="contact-row"><span class="contact-label">Phone</span><a class="contact-value" href="tel:+971542203016">+971 54 220 3016</a></div><div class="contact-row"><span class="contact-label">Based in</span><span class="contact-value">Ajman, UAE</span></div><div class="contact-row"><span class="contact-label">Email</span><a class="contact-value" href="mailto:moomenmohamed52@gmail.com">moomenmohamed52@gmail.com</a></div><div class="contact-row"><span class="contact-label">LinkedIn</span><a class="contact-value" href="https://www.linkedin.com/in/momen-mohamed-mo" target="_blank" rel="noopener noreferrer">View LinkedIn profile ↗</a></div></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 Momen Rabee Mohamed Mahmoud</span><span>Relationship management · Customer experience · Service quality</span></div></footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-btn');
+    const menu = document.querySelector('#site-menu');
+    menuButton.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      menu.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
